@@ -1,0 +1,38 @@
+<div class="container px-4 py-5" id="featured-3">
+    <h2 class="pb-2 border-bottom">Offers</h2>
+    <span class="fw-bold">Total: {{totalCount}}</span>
+    <div class="row g-4 pt-5 row-cols-1">
+        <app-offer-search-form (search)="onSearch($event)"></app-offer-search-form>
+        <ng-container *ngIf="isLoading; else content">
+            <div class="d-flex justify-content-center">
+                <div class="spinner-border" role="status">
+                    <span class="visually-hidden">Loading...</span>
+                </div>
+            </div>
+        </ng-container>
+        <ng-template #content>
+            <div class="table-responsive">
+                <table class="table">
+                    <thead class="fw-semibold fs-4">
+                        <tr>
+                            <th>#</th>
+                            <th>Brand</th>
+                            <th>Model</th>
+                            <th>Registration Date</th>
+                            <th>Supplier</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr *ngFor="let offer of offers">
+                            <td>{{offer.id}}</td>
+                            <td>{{offer.brand}}</td>
+                            <td>{{offer.model}}</td>
+                            <td>{{offer.registrationDate | date: "dd.MM.yyyy, HH:mm"}}</td>
+                            <td>{{offer.supplierName}}</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </ng-template>
+    </div>
+</div>

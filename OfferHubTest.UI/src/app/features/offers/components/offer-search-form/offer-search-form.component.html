@@ -1,0 +1,21 @@
+<div class="card mb-3">
+    <div class="card-body">
+        <h5 class="card-title">Searching</h5>
+        <form (ngSubmit)="onSubmit()" class="row g-3">
+            <div class="col-md-4">
+                <input type="text" class="form-control" placeholder="Brand" [(ngModel)]="filter.brand" name="make" />
+            </div>
+            <div class="col-md-4">
+                <input type="text" class="form-control" placeholder="Model" [(ngModel)]="filter.model" name="model" />
+            </div>
+            <div class="col-md-4">
+                <input type="text" class="form-control" placeholder="Supplier" [(ngModel)]="filter.supplierName"
+                    name="supplier" />
+            </div>
+            <div class="col-12 d-flex gap-2 justify-content-end">
+                <button type="submit" class="btn btn-primary">Search</button>
+                <button type="button" class="btn btn-secondary" (click)="onReset()">Reset</button>
+            </div>
+        </form>
+    </div>
+</div>

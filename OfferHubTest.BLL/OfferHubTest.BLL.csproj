@@ -1,0 +1,19 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="AutoMapper" Version="15.0.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\OfferHubTest.DAL\OfferHubTest.DAL.csproj" />
+    <ProjectReference Include="..\OfferHubTest.DTO\OfferHubTest.DTO.csproj" />
+    <ProjectReference Include="..\OfferHubTest.Shared\OfferHubTest.Shared.csproj" />
+  </ItemGroup>
+
+</Project>
