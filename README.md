@@ -43,3 +43,11 @@ This separation ensures maintainability, testability, and scalability.
 - Entity Framework Core migrations
 - Angular frontend consuming backend APIs
 - Clean separation of concerns (API / BLL / DAL)
+
+## Project Goals
+
+This project was built to:
+- Demonstrate backend design and clean architecture principles
+- Show practical experience with ASP.NET Core Web API and Angular
+- Reflect real-world business logic rather than academic examples
+- Serve as a technical portfolio project
